@@ -1,0 +1,164 @@
+
+    :root {
+        /* Professional Forest Palette */
+        --deep-forest: #1a2e26;       /* Deep Header/Text */
+        --moss-accent: #2d6a4f;      /* Primary Brand Color */
+        --sage-muted: #b7d1c1;       /* UI Accents */
+        --background-soft: #f4f7f6;  /* Neutral Background */
+        --surface-white: #ffffff;
+        --border-color: #e0e6e3;
+        --text-main: #2d3436;
+        --text-secondary: #636e72;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    
+    body { 
+        font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; 
+        background-color: var(--background-soft);
+        color: var(--text-main);
+        line-height: 1.6;
+    }
+
+    /* Professional Navigation */
+    .header {
+        background: var(--deep-forest);
+        color: white;
+        padding: 0.8rem 2rem;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        border-bottom: 3px solid var(--moss-accent);
+    }
+
+    .header h2 { 
+        font-size: 1.1rem; 
+        font-weight: 600; 
+        letter-spacing: -0.5px;
+        text-transform: uppercase;
+    }
+
+    /* Hero Section - Refined & Minimal */
+    .hero {
+        background: var(--deep-forest);
+        padding: 100px 20px;
+        text-align: center;
+        border-bottom: 1px solid rgba(255,255,255,0.1);
+    }
+    .hero h1 { 
+        font-size: 2.8rem; 
+        font-weight: 800; 
+        margin-bottom: 15px;
+        color: white;
+    }
+    .hero p { 
+        color: var(--sage-muted); 
+        max-width: 600px; 
+        margin: 0 auto 40px;
+        font-size: 1.1rem;
+    }
+
+    /* Corporate Button Styling */
+    .btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        padding: 10px 24px;
+        font-size: 0.9rem;
+        font-weight: 600;
+        border-radius: 6px; /* Sharper corners for professionalism */
+        transition: all 0.2s ease;
+        cursor: pointer;
+        text-decoration: none;
+        border: 1px solid transparent;
+    }
+
+    .btn-primary {
+        background: var(--moss-accent);
+        color: white;
+    }
+    .btn-primary:hover {
+        background: #1b4332;
+        box-shadow: 0 4px 12px rgba(45, 106, 79, 0.2);
+    }
+
+    .btn-outline {
+        border-color: rgba(255,255,255,0.3);
+        color: white;
+    }
+    .btn-outline:hover {
+        background: rgba(255,255,255,0.05);
+        border-color: white;
+    }
+
+    /* Clean Grid System */
+    .features {
+        padding: 80px 20px;
+        max-width: 1200px;
+        margin: 0 auto;
+    }
+    .feature-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 24px;
+    }
+    .feature-card {
+        background: var(--surface-white);
+        padding: 32px;
+        border-radius: 8px;
+        border: 1px solid var(--border-color);
+        transition: border-color 0.3s ease;
+    }
+    .feature-card:hover {
+        border-color: var(--moss-accent);
+    }
+    .feature-icon {
+        color: var(--moss-accent);
+        margin-bottom: 16px;
+        font-size: 32px;
+    }
+    .feature-card h3 {
+        font-size: 1.25rem;
+        margin-bottom: 12px;
+        color: var(--deep-forest);
+    }
+    .feature-card p {
+        color: var(--text-secondary);
+        font-size: 0.95rem;
+    }
+
+    /* Map Interface Styling */
+    #previewMap {
+        height: 500px;
+        background: #e5e5e5;
+        border-radius: 12px;
+        border: 1px solid var(--border-color);
+        box-shadow: 0 20px 40px rgba(0,0,0,0.05);
+    }
+
+    /* Minimal User Panel */
+    .user-panel {
+        position: fixed;
+        top: 80px;
+        right: 40px;
+        background: var(--surface-white);
+        padding: 12px 20px;
+        border-radius: 8px;
+        border: 1px solid var(--border-color);
+        box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+        z-index: 100;
+    }
+
+    .footer {
+        padding: 60px 20px;
+        background: #0d1a15;
+        color: var(--sage-muted);
+        text-align: center;
+        font-size: 0.85rem;
+        border-top: 1px solid var(--deep-forest);
+    }
+
+    @media (max-width: 992px) {
+        .feature-grid { grid-template-columns: 1fr; }
+        .hero h1 { font-size: 2.2rem; }
+    }
